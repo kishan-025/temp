@@ -1,0 +1,5 @@
+{
+  "name": "AI Oncologist",
+  "description": "An AI-powered web application that allows users to upload medical images of skin lesions to receive a preliminary prediction on whether it might be cancerous. This tool is for informational purposes only and does not replace a professional medical diagnosis.",
+  "requestFramePermissions": []
+}
